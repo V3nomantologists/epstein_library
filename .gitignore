@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.python-version
+.pytest_cache/
+.coverage
+
+# Data / state
+*.db
+*.sqlite
+*.sqlite3
+data/
+data/raw/
+parsed/
+chunks/
+embeddings/
+pdfs/
+output/
+exports/
+db/
+index/
+vectors.index
+vector_map.json
+vector_meta.json
+faiss_v1.index
+faiss_v1.meta.json
+
+# Logs / temp
+*.log
+tmp/
+.cache/
+.ipynb_checkpoints/
+After Docker is installed — exact c.txt
+streamlit/secrets.toml
+secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node / Next (root-level fallback)
+node_modules/
+.next/
+.turbo/
+out/
+.eslintcache
+.env
+.env.*

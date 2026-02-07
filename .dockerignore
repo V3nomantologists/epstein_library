@@ -1,0 +1,29 @@
+# Exclude local virtual environment and caches
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Exclude dataset and exports from the build context
+data/
+exports/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+
+# Environment files and DBs
+.env
+*.db
+
+# Python packaging
+*.egg-info/
+build/
+dist/
+
+# Generated vector index files
+vectors.index
+vector_map.json
+vector_meta.json

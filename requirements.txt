@@ -1,0 +1,30 @@
+pytesseract
+pdf2image
+pillow
+spacy
+pandas
+streamlit
+sqlite-utils
+networkx
+pypdf
+openai
+redis
+rq
+psycopg2-binary
+sqlalchemy
+fastapi
+uvicorn[standard]
+
+# For embeddings and vector search
+faiss-cpu
+numpy
+tqdm
+
+# Local embedding model (sentence-transformers) to avoid OpenAI API costs
+sentence-transformers
+tiktoken
+xxhash
+
+# CPU-only PyTorch (avoid CUDA / NVIDIA wheels)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0+cpu
